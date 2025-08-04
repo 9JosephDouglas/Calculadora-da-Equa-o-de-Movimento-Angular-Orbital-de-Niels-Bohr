@@ -1,0 +1,23 @@
+using System;
+class Calculador {
+  static void Main() {
+    Console.WriteLine("Bem-vindo a calculadora de Equação de Movimento Angular Orbital de Niels Bohr"); 
+    
+    Console.WriteLine("\nDigite a quantidade de átomos(n):"); 
+    string entradaN = Console.ReadLine();  
+    
+    Console.WriteLine("\nDigite a constante de planck (j.s):"); 
+    string entradaPlanck = Console.ReadLine();   
+    
+    Console.WriteLine("\nDigite a constante de pi(3,14):"); 
+    string entradaPi = Console.ReadLine(); 
+    
+    double n = double.Parse(entradaN); 
+    double h = double.Parse(entradaPlanck); 
+    double pi = double.Parse(entradaPi); 
+    
+    double L = n*h/2*pi; 
+    
+    Console.WriteLine("\nO Movimento Angular Orbital de Niels Bohr é:" + L);
+  }
+}
